@@ -1,0 +1,36 @@
+h1{
+    background-color: yellow;
+    border: 2px solid black;
+}
+@media(width: 390px) {
+    h1 {
+        background-color: rgb(194, 82, 100);
+        color: aliceblue;
+    }
+    div {
+        background-color: blue;
+        height: 200px;
+        width: 200px;
+        border-radius: 50%;
+        margin : 30px;
+    }
+}
+@media (max-width: 200px){
+    h1 {
+        font-size: 15px;
+    }
+    
+}
+@media (min-width:600px){
+    h1 {
+        background-color: rgb(252, 151, 0);
+    }
+}
+
+
+
+@media(min-width: 700px) and (max-width: 1100px){
+    h1 {
+        background-color: chartreuse;
+    }
+}

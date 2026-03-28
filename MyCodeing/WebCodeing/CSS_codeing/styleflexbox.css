@@ -1,0 +1,35 @@
+#container {
+  height: 500px;
+  width: 60%;
+  background-color: azure;
+  margin: 10px auto;
+  border: 2px solid black;
+  display: flex;
+  flex-direction:row;
+  justify-content: flex-start;
+  /* flex-wrap:wrap; */
+  align-items: flex-start;
+  /* align-content:flex-end; */
+}
+
+#orange{
+  /*align-self: flex-start;*/   /* This is work when you disabled the wrap property */
+  /* flex-basis:200px; */
+  /* flex-grow: 1; */
+  flex-shrink: 1;
+}
+#indigo{
+  /* flex-grow: 3; */
+  flex-shrink: 2 ;
+}
+
+h1 {
+  text-align: center;
+}
+#container div{
+    height: 100px;
+    width: 200px;
+    color: aliceblue;
+    text-align: center;
+    font-size: 1.5em;
+}

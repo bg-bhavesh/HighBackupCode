@@ -1,0 +1,19 @@
+.box {
+    background-color: pink;
+    border: 2px solid black;
+    height: 150px;
+    width: 150px;
+    font-size: 2rem;
+    text-align: center;
+}
+.one {
+    background-color:aquamarine;
+    position: relative;    /* this is work if the position is not a defult or not a static */
+    z-index: 4;
+}
+.two {
+    background-color: darksalmon;
+    position: relative;
+    z-index: 3;
+    bottom: 50px;
+}

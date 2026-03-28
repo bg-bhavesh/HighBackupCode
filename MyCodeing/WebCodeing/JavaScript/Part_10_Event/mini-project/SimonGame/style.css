@@ -1,0 +1,62 @@
+body {
+  text-align: center;
+}
+
+.btn {
+  height: 200px;
+  width: 200px;
+  border-radius: 20%;
+  border: 10px solid black;
+  margin: 2rem;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+}
+
+.red {
+  background-color: #d95980;
+}
+
+.yellow {
+  background-color: #f99b45;
+}
+
+.green {
+  background-color: #63aac0;
+}
+
+.purple {
+  background-color: #819ff9;
+}
+
+.flash {
+  background-color: white;
+}
+
+.userflash {
+  opacity: 0.5;
+}
+
+#start-btn {
+  font-size: 20px;
+  border-radius: 10px;
+  height: 50px;
+  width: 150px;
+  background-color: rgba(40, 40, 228, 0.758);
+  color: aliceblue;
+}
+
+#start-btn:hover {
+  border-radius: 10px;
+  background-color: blue;
+}

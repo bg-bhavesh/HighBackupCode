@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=\, initial-scale=1.0" />
+    <title>Add Chats</title>
+  </head>
+  <body>
+    <h1>Write A New Chats</h1>
+    <form method="post" action="/Chats">
+      <label for="fr"> From : </label>
+      <input
+        type="text"
+        placeholder="Who Are you ?"
+        id="fr"
+        name="from"
+        required
+      />
+      <br />
+      <br />
+      <label for="to"> To : </label>
+      <input
+        type="text"
+        placeholder="Sand To ... "
+        id="to"
+        name="to"
+        required
+      />
+      <br />
+      <br />
+      <label for="Massge">Massage : </label> <br />
+      <textarea
+        cols="35"
+        rows="7"
+        id="Massge"
+        placeholder="Type a Massage"
+        name="msg"
+        style="margin-top: 5px"
+        required
+      ></textarea>
+      <br />
+      <br />
+
+      <button>Send..</button>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Edit User</title>
+  </head>
+  <body>
+    <h2>Edit UserName.../</h2>
+    <p>
+      <strong style="font-size: larger"> Current Username : </strong> <%=
+      user.username %>
+    </p>
+
+    <p>
+      <strong style="font-size: larger">User ID:</strong>
+      <%= user.id %>
+    </p>
+
+    <form method="POST" action="/users/<%=user.id%>/?_method=PATCH">
+      <label for="username">
+        <strong style="font-size: larger"> Change To :</strong></label
+      >
+      <input
+        type="text"
+        id="username"
+        name="username"
+        value="<%=user.username%>"
+        required
+      />
+      <br />
+      <br />
+      <label for="pass"
+        ><strong style="font-size: larger">Password :</strong></label
+      >
+      <input type="password" name="password" id="pass" required />
+      <a href="/users/<%= user.id %>/pass">Get Password</a>
+      <br /><br />
+
+      <button type="submit">Update</button>
+    </form>
+  </body>
+</html>

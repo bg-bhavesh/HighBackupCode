@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ERROR</title>
+    <style>
+      .error-container {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .error-container h2 {
+        font-size: 32px;
+        font-weight: bold;
+      }
+      body {
+        user-select: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="error-container">
+      <h3>
+     <%  for(key in instadata){ %> 
+      <%= instadata[key].name %> 
+     <% } %> 
+      </h3>
+      <h2>
+        PAGE NOT FOUND <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        400!
+      </h2>
+    </div>
+  </body>
+</html>
+
+

@@ -1,0 +1,15 @@
+div{
+    margin: auto;
+    height: 100px;
+    width: 200px;
+    position: relative;
+    top: 100px;
+    background-color: rgba(0, 0, 255, 0.667);
+     box-shadow: 2px 4px 12px rgb(0, 0, 0);
+    transition: 0.5 s ease-in;
+}
+div:hover{
+
+    box-shadow: 3px 10px 26px rgb(0, 0, 0);
+
+}

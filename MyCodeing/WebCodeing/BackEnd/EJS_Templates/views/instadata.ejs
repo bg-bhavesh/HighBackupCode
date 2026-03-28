@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instagram</title>
+<link rel="stylesheet" href="/style.css">
+  </head>
+
+  <body>
+    <main>
+      <header>
+        <h2>WELLCOME TO INSTAPAGE @<%= data.name %></h2>
+        <button> Follow ME..! </button>&nbsp;&nbsp;
+        <button> Like ME </button>
+        <p id="p"></p>
+
+        <h2>Followers : <%= data.followers %></h2>
+        <h2>Followers : <%= data.following %></h2>
+
+        <h2>POST'S</h2>
+        <hr>
+      </header>
+
+      <% for (post of data.posts){ %>
+      <article>
+        <img src="<%=post.image%>" alt="">
+        <p>
+          likes : <%= post.likes %> &nbsp;&nbsp;&nbsp;
+          comments : <%= post.comments %>
+        </p>
+      </article>
+      <% } %>
+
+      <hr />
+    </main>
+  </body>
+  <script src="/app.js"></script>
+</html>

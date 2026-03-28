@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add to Databases</title>
+  </head>
+  <body>
+    <h3>User Adding Process</h3>
+    <form method="post" action="/users/all">
+      <label for="id">Add id : </label>
+      <input
+        type="text"
+        name="id"
+        id="id"
+        pattern="[A-Za-z0-9\-]+"
+        title="Only letters, numbers and hyphen (-) allowed"
+        placeholder="example: user-123"
+        required
+      />
+
+      <br />
+      <br />
+      <label for="Name"> Add Name : </label>
+      <input type="text" name="username" id="Name" required />
+      <br />
+      <br />
+      <label for="Gmail">Add Gmail : </label>
+      <input type="email" name="email" id="Gmail" required />
+      <br />
+      <br />
+      <label for="Pass">Add Password : </label>
+      <input type="password" name="password" id="Pass" required />
+      <br />
+      <br />
+      <button id="btn">SUBMIT</button>
+    </form>
+    <br />
+    <a href="http://localhost:8080/users">
+      <button>Home</button>
+    </a>
+  </body>
+  <script src="/help.js"></script>
+</html>

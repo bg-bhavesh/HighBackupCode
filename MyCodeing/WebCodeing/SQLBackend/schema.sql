@@ -1,0 +1,6 @@
+CREATE TABLE user (
+  id VARCHAR(225) PRIMARY KEY,
+  username VARCHAR(255),
+  email VARCHAR(255) UNIQUE,
+  password VARCHAR(255)
+);

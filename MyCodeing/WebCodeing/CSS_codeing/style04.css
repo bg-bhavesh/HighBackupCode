@@ -1,0 +1,35 @@
+div{
+    background-color: rgba(255, 0, 0, 0.539); /* alpha property*/
+    height: 100px;
+    width: 200px;
+}
+.opacity{
+     background-color: rgb(30, 255, 0);
+     height: 100px;
+    width: 200px;
+   opacity: 0.4;       /*  opacity property */
+}
+
+
+.ti{
+    background-color: blue;
+    margin: 10px;
+    height: 150px;
+    width: 150px;
+    transition-duration: 1s;
+    transition-delay:1s
+}
+.ti:hover{
+background-color: rgba(8, 0, 255, 0.527);
+border-radius: 50%;
+}
+.shor_Hand{
+height: 80px;
+width: 80px;
+margin-left: 40px;
+transition:margin-top 2s ease-in-out 0.3s;
+}
+.shor_Hand:hover{
+    background-color: pink;
+    margin-top: 200px;
+}

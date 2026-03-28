@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Chats</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+      <h3>All Chats</h3>
+      <a href="http://localhost:8080/chats/new"><button> Add Chats </button></a>
+      <br>
+      <br>
+        <% for(let chat of chats){ %>
+            <div class="chat">
+                <p>From : <%= chat.from %></p>
+                <div class="msg">
+                    <p>Massge : <%= chat.msg %></p>
+                    <span>
+                       <form  method="get" action="/Chats/<%=chat._id%>/edit">
+                            <button style="margin-bottom: 3px;"> EDIT MSG</button>
+                      </form>
+      
+                      <form method="post" action="/Chats/<%=chat.id%>/delete/?_method=DELETE">
+                            <button id="btn">Delete chat </button>
+                      </form>
+                    </span>
+                     
+                </div>
+                <p>Recived By : <%= chat.to %></p>
+                <hr style="color: burlywood;">
+                <p> Time : <%= chat.created_at.toString().split(" ")[4] %></p> <!-- we get the 4th index -->
+                <p> Date : <%= chat.created_at.toString().split(" ").slice(0,4).join("-") %></p> <!-- to join the array date  -->
+            
+            </div>
+            <br>
+            <br>
+        <% } %>
+  </body>
+  <script src="app.js"></script>
+</html>

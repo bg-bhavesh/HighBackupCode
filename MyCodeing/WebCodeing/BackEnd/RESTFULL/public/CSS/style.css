@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+}
+
+body {
+  min-height: 100vh;
+  background: #ffffff;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  color: #d80000;
+  margin-bottom: 20px;
+}
+
+.posts-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.post {
+  width: 320px;
+  min-height: 200px;
+  background: #b9b083;
+  padding: 16px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.user {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.work {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #ffffff;
+  text-transform: uppercase;
+  word-break: break-word;
+}
+
+#Deatils {
+  margin-top: auto;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+a {
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  color: #fff;
+  background-color: rgba(202, 152, 87, 0.85);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+a:hover {
+  background-color: rgba(203, 133, 40, 0.9);
+}
+
+#Deatils form button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  background: #ff4d4d;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#Deatils form button:hover {
+  background: #cc0000;
+}

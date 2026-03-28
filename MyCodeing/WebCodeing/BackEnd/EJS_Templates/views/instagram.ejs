@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instagram</title>
+  </head>
+  <body>
+    <h2>WELLCOME TO INSTAPAGE @<%= username %></h2>
+    <button>Follow ME..!</button>
+    <button>Like ME</button>
+
+    <h2>The User's Follow you</h2>
+    <ul>
+       <% for( name of follow) { %> 
+            <li><%= name %></li>
+        <% } %>
+    </ul>
+</body>
+</html> 
+
+

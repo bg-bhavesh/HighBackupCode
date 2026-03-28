@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Get Password</title>
+  </head>
+  <body>
+    <p><strong> Id : </strong> <%= ans.id %></p>
+    <p><strong>UserName : </strong> <%= ans.username %></p>
+    <form method="post" action="/users/<%= ans.id%>/verify">
+      <label for="GMAIL"> <strong>Verify your Gmail :</strong> </label>
+      <input type="email" name="email" id="GMAIL" required />
+      <button>Verify</button>
+    </form>
+    <br />
+    <span>
+      <button id="button">GET email</button>
+      <p id="email" style="display: none"><%= ans.email %></p>
+      <p id="p"></p>
+    </span>
+  </body>
+  <script src="/help.js"></script>
+</html>

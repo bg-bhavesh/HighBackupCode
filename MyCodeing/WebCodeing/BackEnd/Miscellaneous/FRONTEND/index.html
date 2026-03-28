@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GET&POST</title>
+  </head>
+  <body>
+    <h2>GET-REQUEST</h2>
+    <form method="get" action="http://localhost:3000/register">
+      <input type="text" name="username" id="user1" placeholder="username" />
+      <input
+        type="password"
+        name="password"
+        id="pass1"
+        placeholder="password"
+      />
+      <button>SUBMIT</button>
+    </form>
+    <hr />
+    <h2>POST-REQUEST</h2>
+    <form method="post" action="http://localhost:3000/register">
+      <input type="text" name="username" id="user2" placeholder="username" />
+      <input
+        type="password"
+        name="password"
+        id="pass2"
+        placeholder="password"
+      />
+      <button>SUBMIT</button>
+    </form>
+  </body>
+</html>

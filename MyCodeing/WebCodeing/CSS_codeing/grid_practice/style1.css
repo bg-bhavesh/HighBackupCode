@@ -1,0 +1,40 @@
+/* .loader {
+    border: 15px solid #d6d3d3;
+    border-top: 15px solid rgb(186, 157, 85);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation:spin 2s linear infinite;
+}
+
+@keyframes spin {
+0% {
+transform: rotate(0deg);
+}
+100% {
+transform: rotate(360deg);
+}
+} */
+
+
+
+
+.loader {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 6px solid rgba(0, 0, 0, 0.1);
+  border-top-color: rgb(186, 157, 85);
+  animation: smooth-spin 3s linear infinite;
+}
+
+@keyframes smooth-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+

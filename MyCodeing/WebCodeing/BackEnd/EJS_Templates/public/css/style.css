@@ -1,0 +1,36 @@
+body {
+  user-select: none;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  background-color: rgba(147, 85, 106, 0.726);
+}
+
+main {
+  width: 450px;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+}
+
+button {
+  margin: 5px;
+}
+
+article {
+  margin-top: 25px;
+}
+
+img {
+  height: 400px;
+  width: 400px;
+  display: block;
+  margin: 0 auto;
+}
+
+p {
+  text-align: center;
+}

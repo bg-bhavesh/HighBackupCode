@@ -1,0 +1,43 @@
+<%- layout("/layouts/boilerplat") %>
+
+<div class="container mt-4">
+  <div class="row justify-content-center">
+    <div class="col-lg-8 col-md-10 col-sm-12">
+      <h3 class="mb-3 text-center">List Details</h3>
+
+      <div class="card shadow-sm">
+        <img
+          src="<%= List.image %>"
+          class="card-img-top show-img"
+          alt="listing-image"
+        />
+
+        <div class="card-body">
+          <p class="card-text">
+            <b><%= List.title %></b><br />
+            <%= List.description %><br /><br />
+
+            <b>&#8377;<%= List.price.toLocaleString("en-IN") %></b><br />
+            <%= List.location %>, <%= List.country %>
+          </p>
+
+          <div class="d-flex gap-2 mt-3">
+            <a
+              href="/Listing/<%= List._id %>/edit"
+              class="btn btn-outline-dark"
+            >
+              Edit
+            </a>
+
+            <form
+              method="post"
+              action="/Listing/<%= List._id %>?_method=DELETE"
+            >
+              <button class="btn btn-danger">Delete</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

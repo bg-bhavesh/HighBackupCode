@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DETAILS</title>
+    <style>
+        table {
+          border-collapse: collapse;
+        }
+
+        th, td {
+          border: 1px solid black;
+          padding: 8px 16px;  
+          text-align: center; 
+        }
+
+        button {
+          padding: 4px 10px;
+        }
+</style>
+
+  </head>
+  <body>
+    <h2>USER DETAILS</h2>
+
+     <a href="http://localhost:3000/users/add">
+      <button>Add New Users</button>
+      <br>
+      <br>
+    </a>
+     <h2>You Have : <%=count%> : Users in Your Databases</h2>
+     
+    <table border="2" style="border-collapse: collapse;">
+      <tr>
+        <th>Sec.</th>
+        <th>ALL ID'S </th>
+        <th>NAME</th>
+        <th>GMAIL</th>
+        <th>EDITE USERNAME..+ </th>
+        <th>DELETE..-</th>
+      </tr>
+      <tr>
+       <% for(els of data){ %>
+           <tr>
+            <td></td>
+            <td><%=els.id%></td>
+            <td><%=els.username %></td>
+            <td><%=els.email%></td>
+            <form method="get" action="/users/<%=els.id%>/edit">
+                <td><button> Edit.. </button></td>
+            </form>
+            <form method="post" action="/users/<%=els.id%>?_method=DELETE">
+               <td><button> Delete </button></td>
+            </form>
+           </tr>
+       <% } %>
+      </tr>
+    </table>
+  </body>
+</html>
+
+

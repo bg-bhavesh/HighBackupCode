@@ -1,0 +1,65 @@
+{
+  "manifest_version": 3,
+  "name": "Gesture-Controlled Browser",
+  "version": "1.0.0",
+  "description": "Control any webpage using hand gestures via webcam. Scroll, zoom, and navigate hands-free using AI-powered hand tracking.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": [
+        "vendor/mediapipe/camera_utils.js",
+        "vendor/mediapipe/drawing_utils.js",
+        "vendor/mediapipe/hands/hands.js",
+        "gesture-engine/gestureConfig.js",
+        "gesture-engine/handTracker.js",
+        "gesture-engine/gesture.js",
+        "gesture-engine/actionMapper.js",
+        "gesture-engine/gestureSystem.js",
+        "ui/canvas.js",
+        "ui/gestureHUD.js",
+        "content.js"
+      ],
+      "css": ["ui/overlay.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "gesture-engine/gestureConfig.js",
+        "gesture-engine/handTracker.js",
+        "gesture-engine/gesture.js",
+        "gesture-engine/actionMapper.js",
+        "gesture-engine/gestureSystem.js",
+        "ui/canvas.js",
+        "ui/gestureHUD.js",
+        "vendor/mediapipe/camera_utils.js",
+        "vendor/mediapipe/drawing_utils.js",
+        "vendor/mediapipe/hands/*",
+        "icons/*"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

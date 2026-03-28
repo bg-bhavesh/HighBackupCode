@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gesture Control</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <div class="logo-wrap">
+      <img src="../icons/icon48.png" alt="icon" width="32" height="32">
+    </div>
+    <div>
+      <div class="title">Gesture Browser</div>
+      <div class="sub">Hand-tracking control</div>
+    </div>
+  </div>
+
+  <div class="toggle-row">
+    <span class="toggle-label">Enable gestures</span>
+    <label class="switch">
+      <input type="checkbox" id="toggleGesture">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="status" id="statusBox">
+    <span class="dot" id="dot"></span>
+    <span id="statusText">Inactive — toggle to start</span>
+  </div>
+
+  <div class="section">Settings</div>
+
+  <div class="row">
+    <label>Scroll speed</label>
+    <input type="range" id="scrollSpeed" min="2" max="25" value="12">
+    <span id="scrollVal">12</span>
+  </div>
+  <div class="row">
+    <label>Zoom speed</label>
+    <input type="range" id="zoomSpeed" min="1" max="10" value="4">
+    <span id="zoomVal">4</span>
+  </div>
+
+  <div class="section">Gesture guide</div>
+  <div class="gestures">
+    <div class="g-row"><b>✌ Two fingers up/down</b> — Scroll</div>
+    <div class="g-row"><b>👌 Pinch</b> — Zoom in</div>
+    <div class="g-row"><b>✋ Open hand</b> — Reset zoom</div>
+    <div class="g-row"><b>👈 Swipe left</b> — Go back</div>
+    <div class="g-row"><b>👉 Swipe right</b> — Go forward</div>
+  </div>
+
+  <div class="footer">v1.0.0 · All processing local · No data sent</div>
+  <script src="popup.js"></script>
+</body>
+</html>
